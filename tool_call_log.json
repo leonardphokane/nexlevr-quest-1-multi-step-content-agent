@@ -1,0 +1,82 @@
+[
+  {
+    "step": 1,
+    "timestamp_utc": "2026-12-09T12:16:00.123230+00:00",
+    "agent": "Planner",
+    "tool_name": "generate_content_plan",
+    "model": "gemini-3.5-flash-lite",
+    "latency_sec": 8.17,
+    "inputs": {
+      "brand": "NeonPay Innovators",
+      "theme": "Bridging cash realities with real-time digital payments (PayShap, QR, contactless) and daily reconciliation"
+    },
+    "outputs_summary": "Here is the weekly content plan for **NeonPay Innovators**, structured for the Research and Drafting agents.\n\n### **Weekly Theme:** Bridging Cash Realities with Real-Time Digital Payments (PayShap, QR, Contactless) and Daily Reconciliation\n\n---\n\n### **1. Blog Draft (350–500 words..."
+  },
+  {
+    "step": 2,
+    "timestamp_utc": "2026-12-09T12:19:13.334554+00:00",
+    "agent": "Researcher",
+    "tool_name": "google_search_fallback_429",
+    "model": "gemini-3.5-flash-lite",
+    "latency_sec": 193.202,
+    "inputs": {
+      "query": "South Africa informal retail spaza shop market size statistics 2025 2026",
+      "search_grounded": false
+    },
+    "outputs_summary": {
+      "search_grounded": false,
+      "sources_found": 0,
+      "sources": []
+    }
+  },
+  {
+    "step": 3,
+    "timestamp_utc": "2026-12-09T12:22:26.705539+00:00",
+    "agent": "Researcher",
+    "tool_name": "google_search_fallback_429",
+    "model": "gemini-3.5-flash-lite",
+    "latency_sec": 193.37,
+    "inputs": {
+      "query": "South Africa digital payments small business adoption PayShap QR codes",
+      "search_grounded": false
+    },
+    "outputs_summary": {
+      "search_grounded": false,
+      "sources_found": 0,
+      "sources": []
+    }
+  },
+  {
+    "step": 4,
+    "timestamp_utc": "2026-12-09T12:22:32.197940+00:00",
+    "agent": "Writer",
+    "tool_name": "draft_weekly_pack",
+    "model": "gemini-3.5-flash-lite",
+    "latency_sec": 5.491,
+    "inputs": {
+      "deliverables": [
+        "Blog draft (350-500 words)",
+        "3 social media posts (LinkedIn, X/Twitter, Instagram/Community)",
+        "Weekly newsletter digest"
+      ]
+    },
+    "outputs_summary": {
+      "draft_length_chars": 7021
+    }
+  },
+  {
+    "step": 5,
+    "timestamp_utc": "2026-12-09T12:22:36.418171+00:00",
+    "agent": "Reviewer",
+    "tool_name": "audit_claims_and_finalize",
+    "model": "gemini-3.5-flash-lite",
+    "latency_sec": 4.22,
+    "inputs": {
+      "draft_length_chars": 7021,
+      "verified_sources_count": 0
+    },
+    "outputs_summary": {
+      "final_length_chars": 8203
+    }
+  }
+]
